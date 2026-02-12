@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zitfuse Social Media Graphic</title>
+    <!-- Tailwind CSS for rapid styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat (Sans) and Merriweather (Serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Montserrat:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        .font-sans { font-family: 'Montserrat', sans-serif; }
+        .font-serif { font-family: 'Merriweather', serif; }
+        /* The container forces a perfect 1080x1080 square for taking a clean screenshot */
+        .social-post-container {
+            width: 1080px;
+            height: 1080px;
+            transform-origin: top left;
+        }
+    </style>
+</head>
+<body class="bg-gray-200 flex items-center justify-center min-h-screen p-8">
+
+    <!-- THIS IS THE POST TO SCREENSHOT -->
+    <div class="social-post-container relative overflow-hidden bg-slate-900 text-white shadow-2xl flex flex-col font-sans">
+        
+        <!-- Background Glows / Textures -->
+        <div class="absolute top-[0%] right-[-10%] w-[800px] h-[800px] bg-blue-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-[-10%] left-[0%] w-[800px] h-[800px] bg-yellow-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <!-- Header: Logo Area -->
+        <div class="flex justify-between items-center px-12 pt-12 z-10">
+            <div class="flex items-center gap-4">
+                <h1 class="text-4xl font-black tracking-widest text-white">ZITFUSE</h1>
+            </div>
+            <div class="text-yellow-500 font-bold tracking-widest uppercase text-sm border border-yellow-500/50 px-4 py-2 rounded-full bg-yellow-500/10">
+                Law Faculty
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="flex-1 flex flex-col items-center justify-center px-12 pb-12 pt-12 gap-6 z-10 h-full text-center">
+            
+            <h2 class="text-yellow-500 font-bold text-2xl uppercase tracking-[0.3em] mb-2">Meet Your Academic Companion</h2>
+            <h1 class="text-7xl font-black mb-4 uppercase tracking-wider text-white">Emmanuel Mumba</h1>
+            
+            <h3 class="text-2xl text-slate-300 mb-8 font-semibold">
+                4th & Final Year Law Student<br/>
+                <span class="text-xl font-normal text-slate-400 mt-2 block">Copperbelt University</span>
+            </h3>
+
+            <!-- The Bio Hook (Centered & Wider) -->
+            <div class="w-full max-w-4xl font-serif text-[22px] text-slate-200 mb-10 italic leading-relaxed relative z-10 bg-slate-800/60 p-8 rounded-2xl border border-slate-700/50 backdrop-blur-md shadow-xl">
+                <span class="text-6xl text-yellow-500/30 absolute top-2 left-4 pointer-events-none font-sans leading-none">"</span>
+                My results speak for themselves, but my passion lies in helping you reach yours. 
+                <br/><br/>
+                Alongside my colleague <strong class="text-yellow-400">Mr. Musoka Kapita</strong>, I orchestrate the Zitfuse law videos to help you unlock your full academic potential.
+            </div>
+
+            <!-- Value Proposition (Horizontal Grid) -->
+            <div class="w-full max-w-4xl grid grid-cols-3 gap-6 mb-10">
+                <div class="flex flex-col items-center bg-slate-800/40 p-6 rounded-xl border border-slate-700/50 shadow-lg">
+                    <span class="text-yellow-500 mb-2 text-3xl">✓</span> 
+                    <strong class="text-white text-lg mb-2 uppercase tracking-wide">User-Friendly</strong>
+                    <span class="text-slate-300 text-sm">Designed by law students, for law students.</span>
+                </div>
+                <div class="flex flex-col items-center bg-slate-800/40 p-6 rounded-xl border border-slate-700/50 shadow-lg">
+                    <span class="text-yellow-500 mb-2 text-3xl">✓</span> 
+                    <strong class="text-white text-lg mb-2 uppercase tracking-wide">Accessible</strong>
+                    <span class="text-slate-300 text-sm">Expert guidance anytime, anywhere.</span>
+                </div>
+                <div class="flex flex-col items-center bg-slate-800/40 p-6 rounded-xl border border-slate-700/50 shadow-lg">
+                    <span class="text-yellow-500 mb-2 text-3xl">✓</span> 
+                    <strong class="text-white text-lg mb-2 uppercase tracking-wide">Simplified</strong>
+                    <span class="text-slate-300 text-sm">Complex legal concepts made easy.</span>
+                </div>
+            </div>
+
+            <!-- Call To Action -->
+            <div class="bg-gradient-to-r from-yellow-500 to-yellow-400 text-slate-900 px-10 py-5 rounded-full text-center shadow-[0_10px_40px_rgba(234,179,8,0.4)] mt-auto">
+                <div class="font-black text-2xl mb-1 uppercase tracking-tight">Stop waiting. Digitalize your studies.</div>
+                <div class="text-sm font-bold opacity-80 uppercase tracking-widest">
+                    Download on App Store & Google Play
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- END OF POST -->
+
+</body>
+</html>
